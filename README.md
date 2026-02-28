@@ -1,7 +1,7 @@
-# 1
+# Preadme generator
 
-2
+It will generate the read me file
 
 ```bash
-3
-4
+You need to enter the details
+It will be helpful for the viewers to understand your code
